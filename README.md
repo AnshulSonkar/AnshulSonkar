@@ -16,7 +16,6 @@ I don't want my GitHub to just show what I've learned. I want it to show my jour
 
 I don't just want to learn technology. I want to immerse myself in it, understand how it works, and eventually build things that make other people curious.
 
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/anshul-sonkar-3a5b73310/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anshulsonkar2222@gmail.com) 
 
