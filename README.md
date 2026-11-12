@@ -1,4 +1,4 @@
-Hi, I’m Anshul Sonkar👋
+**Hi, I’m Anshul Sonkar👋**
 
 A student who is curious about **how technology is built and what happens behind the scenes.**
 
